@@ -2,7 +2,7 @@
 
 I built a two-instance AWS network and tested whether a private service could accept internal traffic without a direct internet route. I also simulated a CPU spike on the public instance, investigated it in Linux, and verified recovery in CloudWatch.
 
-[Network design and verification](architecture/network-design.md) · [CPU incident report](#cpu-incident-report)
+[Lab screenshots](evidence/README.md) · [Network design and verification](architecture/network-design.md) · [CPU incident report](#cpu-incident-report)
 
 ## Network design
 
